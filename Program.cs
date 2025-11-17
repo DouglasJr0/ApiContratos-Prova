@@ -27,5 +27,6 @@ using (var scope = app.Services.CreateScope())
 RotasGET.Map(app);
 RotasPOST.Map(app);
 RotasDELETE.Map(app);
+RotasPUT.Map(app);
 
 app.Run();
